@@ -1,3 +1,5 @@
+> semi abandon, if you're looking for something better than stock libass please visit my libass fork at [altqx/libass](https://github.com/altqx/libass)
+
 # rassa
 
 `rassa` is a Rust rewrite of the ASS subtitle rendering stack. The project is split into small Rust crates for parsing, font lookup, shaping, rasterization, layout, rendering, and C ABI packaging.
